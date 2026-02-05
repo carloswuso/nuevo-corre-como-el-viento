@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Carrera Atlética FAC</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(135deg, #0b1c2d, #102a44);
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      padding: 30px 15px;
+    }
+
+    .container {
+      max-width: 420px;
+      background: #0f2236;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+    }
+
+    .poster img {
+      width: 100%;
+      display: block;
+    }
+
+    .content {
+      padding: 25px;
+      text-align: center;
+    }
+
+    .content h1 {
+      font-size: 22px;
+      margin-bottom: 10px;
+    }
+
+    .content p {
+      font-size: 15px;
+      line-height: 1.5;
+      color: #d1dbe6;
+      margin-bottom: 15px;
+    }
+
+    .price {
+      font-size: 22px;
+      font-weight: bold;
+      margin: 20px 0;
+      color: #00e0ff;
+    }
+
+    .pay-btn {
+      display: block;
+      width: 100%;
+      background: #5a2dfc;
+      color: #fff;
+      text-decoration: none;
+      padding: 15px;
+      border-radius: 10px;
+      font-size: 16px;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    .pay-btn:hover {
+      background: #4723c9;
+    }
+
+    .footer {
+      font-size: 12px;
+      color: #9fb2c7;
+      margin-top: 15px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- AFICHE -->
+    <div class="poster">
+      <img src="afiche.jpg" alt="Carrera Atlética Fuerza Aeroespacial Colombiana">
+    </div>
+
+    <!-- CONTENIDO -->
+    <div class="content">
+      <h1>Carrera Atlética FAC</h1>
+
+      <p>
+        Bogotá – Domingo 24 de agosto<br>
+        Vive la adrenalina y corre junto a nuestras aeronaves.
+      </p>
+
+      <div class="price">
+        Valor inscripción: $15.000
+      </div>
+
+      <!-- BOTÓN DE PAGO -->
+      <a class="pay-btn"
+         href="https://checkout.wompi.co/l/TU_LINK_WOMPI"
+         target="_blank">
+        Pagar inscripción
+      </a>
+
+      <div class="footer">
+        Pago seguro a través de Wompi
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
